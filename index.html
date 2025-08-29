@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Франция и Германия: борьба за лидерство в Европе</title>
+  <link rel="shortcut icon" href="img/ico.png" type="image/png">
+  <style>
+    :root{
+      --bg: #0f1b2b;        /* фон страницы */
+      --card: #13243a;      /* фон карточек/контейнера */
+      --text: #eaf0f8;      /* основной текст */
+      --muted: #b7c3d6;     /* подписи/вторичный текст */
+      --gold: #d4af37;      /* акцент */
+      --shadow: 0 8px 22px rgba(0,0,0,.35);
+      --good: #51d68a;
+      --bad: #ff6b6b;
+    }
+
+    *{ box-sizing: border-box; }
+    html, body { overflow-x: hidden; }
+
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0; padding: 0;
+      background: url('./img/BG.png') no-repeat center/cover fixed;
+      background-color: var(--bg);
+      color: var(--text);
+    }
+
+    header {
+      background-color: var(--bg);
+      color: #fff; padding: 20px; text-align: center; margin-bottom: 20px;
+      border-bottom: 1px solid rgba(212,175,55,.35);
+      position: sticky; top: 0; z-index: 5;
+    }
+    header img { width: 65px; margin-right: 10px; vertical-align: middle; }
+    header h1 { display: inline-block; font-size: 22px; margin: 0; line-height: 1.25; }
+
+    .container { padding: 20px; max-width: 900px; margin: 0 auto; background: var(--card);
+      border-radius: 10px; box-shadow: var(--shadow); }
+
+    p { font-size: 18px; color: var(--text); line-height: 1.6; }
+    ul { margin-left: 20px; font-size: 18px; }
+    ul li { margin: 6px 0; }
+
+    h2 { color: #fff; margin-top: 20px; font-size: 25px; position: relative; }
+    h2::after{ content:""; display:block; height:3px; width:84px; margin-top:8px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent); border-radius:999px; }
+
+    .image-container { text-align: center; margin: 16px 0; }
+    .image-container img { max-width: 100%; height: auto; border-radius: 10px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 6px 16px rgba(0,0,0,.35); }
+    .image-container img:hover { transform: scale(1.04); box-shadow: 0 14px 28px rgba(0, 0, 0, 0.45); }
+    .image-container .caption { margin-top: 8px; font-size: 14px; color: var(--muted); }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(2,1fr); gap: 14px; }
+    @media (max-width: 880px){ .grid-2 { grid-template-columns: 1fr; } }
+
+    .card { background:#0f2136; border:1px solid rgba(212,175,55,.18); border-radius:12px; padding:14px; }
+
+    .callout{
+      border:1px solid rgba(212,175,55,.35);
+      background:#0a1524;
+      border-left:4px solid var(--gold);
+      border-radius:10px;
+      padding:12px 14px;
+      margin:12px 0;
+    }
+    .callout h3{ margin:0 0 6px 0; font-size:18px; color:var(--gold); letter-spacing:.3px; }
+    .muted{ color: var(--muted); font-size: 16px; }
+    .kbd{ font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      background:#0a1524; border:1px solid rgba(212,175,55,.25); padding:2px 6px; border-radius:6px; }
+
+    /* Элементы мини-практикума */
+    .btn{ padding: 10px 14px; background-color: transparent; border-radius: 8px;
+      border: 1px solid var(--gold); color: var(--text); cursor: pointer; transition: .2s ease;
+      display: inline-flex; align-items:center; justify-content:center; white-space: nowrap; }
+    .btn:hover{ background: rgba(212,175,55,.1); transform: translateY(-1px); }
+    .btn:focus-visible{ outline: 2px solid var(--gold); outline-offset: 2px; }
+    .form-control{ width:100%; padding:10px 12px; border-radius:8px; border:1px solid rgba(212,175,55,.35);
+      background:#0a1524; color:var(--text); }
+    .q-row{ display:grid; grid-template-columns: minmax(0,1fr) auto; gap:10px; align-items:center; }
+    .q-row > *{ min-width: 0; }
+    .q-feedback{ margin-top:6px; font-size:.95rem; }
+    .ok{ color: var(--good); font-weight:600; }
+    .bad{ color: var(--bad); font-weight:600; }
+
+    /* Адаптив */
+    @media (max-width: 700px){
+      .container{ padding: 16px; }
+      h2{ font-size:22px; }
+      p, ul{ font-size: 17px; }
+      .q-row{ grid-template-columns: 1fr; }
+      .btn{ width:100%; }
+    }
+
+    footer { text-align: center; padding: 10px; background-color: var(--bg); color: #fff;
+      margin-top: 20px; border-top: 1px solid rgba(212,175,55,.35); }
+
+    /* Плавное появление секций при скролле */
+    section{ will-change: transform, opacity; }
+    .reveal{ opacity: 0; transform: translateY(14px); transition: opacity .55s ease, transform .6s ease; }
+    .reveal.inview{ opacity: 1; transform: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="./img/LOGO.png" alt="Логотип" title="Логотип">
+    <h1>1.3. Франция и Германия: борьба за лидерство в Европе</h1>
+  </header>
+
+  <div class="container">
+
+    <section>
+      <h2>Франция: путь к Третьей республике (1870)</h2>
+      <p>Вторая империя просуществовала до <strong>1870</strong> года. Начавшаяся в том же году франко-прусская война выявила слабость французской армии: после ряда поражений император <strong>Наполеон III</strong> попал в плен. <strong>4 сентября 1870</strong> Франция была провозглашена <strong>Третьей республикой</strong>, власть перешла к «правительству национальной обороны», которое искало мир с Пруссией, опасаясь революционной вспышки.</p>
+      <div class="image-container">
+        <img src="./img/K1.png" alt="Сдача Наполеона III">
+        <div class="caption">Сдача Наполеона III. Конец Второй империи</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Парижская Коммуна (март—май 1871)</h2>
+      <p>Осаждённый полгода Париж восстал в марте 1871 года. <strong>Парижская коммуна</strong> управляла городом <strong>72 дня</strong> (18 марта — 28 мая). Она упразднила постоянную армию, буржуазный суд, отделила церковь от государства, ввела выборность чиновников, наметила федерацию коммун. Коммуна пала под ударами французской и прусской армий; десятки тысяч погибших, арестованных и сосланных.</p>
+      <div class="image-container">
+        <img src="./img/K2.png" alt="Собрание Парижской Коммуны">
+        <div class="caption">«Неделя баррикад» и поражение Коммуны, 1871</div>
+      </div>
+      <div class="callout">
+        <h3>Запомните</h3>
+        <p>4.09.1870 — провозглашение Третьей республики; 18.03–28.05.1871 — 72 дня Коммуны.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Экономика Франции на рубеже веков</h2>
+      <p>Несмотря на мощь, темпы роста к концу XIX века снижались. После революций и войн Франция уступила <em>США</em> и <em>Германии</em> в промышленном развитии. Зато росла роль банковского капитала: шло слияние банков и промышленности, формировалась <strong>финансовая олигархия</strong>, определявшая политику и экономику страны.</p>
+      <div class="image-container">
+        <img src="./img/K3.png" alt="Промышленность и банки Франции">
+        <div class="caption">От «мастерской Европы» к финансовой мощи</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Германия: объединение и экономический рывок</h2>
+      <p>Победа над Францией открыла путь к объединению: в январе <strong>1871</strong> в Зеркальном зале Версаля прусский король <strong>Вильгельм I</strong> провозглашён императором Германии, принята конституция с ведущей ролью Пруссии. Единый внутренний рынок, отмена таможенных границ, единая денежная система и меры веса/длины запустили промышленный бум (1871–1875).</p>
+      <p>В 1890-е Германия ускоряется: по объёму промышленности — 4-е место в 1870, 3-е в 1880, <strong>2-е в 1913</strong> (после США). Возникают крупные банки и корпорации, монополии в тяжёлой промышленности. Быстрая урбанизация: с <em>1/3</em> городского населения (1871) до <em>2/3</em> (1910).</p>
+      <div class="image-container">
+        <img src="./img/K4.png" alt="Провозглашение Германской империи, 1871">
+        <div class="caption">Версаль, 1871: «рождение» Германской империи</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Колониальная политика и «новый курс»</h2>
+      <p>На рубеже веков Германия активизирует колониальную экспансию. <strong>Вильгельм II</strong> провозглашает «<em>новый курс</em>»: претензии на передел сфер влияния в Африке, Азии, Океании, соответствующие экономической и политической мощи империи. Мирно решить это было невозможно — нарастает конфликтность международной системы.</p>
+      <div class="image-container">
+        <img src="./img/K5.png" alt="Немецкая индустрия и колонии">
+        <div class="caption">Промышленная и колониальная мощь накануне XX века</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Толкование терминов</h2>
+      <ul>
+        <li><strong>Парижская коммуна</strong> — временное революционное правительство Парижа (18.03–28.05.1871).</li>
+        <li><strong>Декрет</strong> — акт высшего органа власти, имеющий силу закона.</li>
+        <li><strong>Концентрация</strong> — сосредоточение ресурсов (капитала, производства) в ограниченном числе центров/фирм.</li>
+      </ul>
+    </section>
+
+    <!-- ===== Мини-практикум ===== -->
+    <section id="quiz">
+      <h2>Мини-практикум: факты и причинно-следственные связи</h2>
+      <div class="card">
+
+        <div class="q-item">
+          <p><strong>1.</strong> В каком году была провозглашена <span class="kbd">Третья Французская республика</span>?</p>
+          <div class="q-row">
+            <input id="q1" type="text" inputmode="numeric" placeholder="Например: 1870" class="form-control">
+            <button class="btn" onclick="checkQ1()">Проверить</button>
+          </div>
+          <div id="q1fb" class="q-feedback"></div>
+        </div>
+
+        <hr style="border:none; height:1px; background:linear-gradient(90deg, transparent, rgba(212,175,55,.6), transparent); margin:12px 0;">
+
+        <div class="q-item">
+          <p><strong>2.</strong> Сколько дней существовала <span class="kbd">Парижская коммуна</span>?</p>
+          <div class="q-row">
+            <input id="q2" type="text" inputmode="numeric" placeholder="Например: 72" class="form-control">
+            <button class="btn" onclick="checkQ2()">Проверить</button>
+          </div>
+          <div id="q2fb" class="q-feedback"></div>
+        </div>
+
+        <hr style="border:none; height:1px; background:linear-gradient(90deg, transparent, rgba(212,175,55,.6), transparent); margin:12px 0;">
+
+        <div class="q-item">
+          <p><strong>3.</strong> Что произошло в <span class="kbd">январе 1871</span> в Зеркальном зале Версаля?</p>
+          <div class="q-row">
+            <select id="q3" class="form-control">
+              <option value="">— выберите —</option>
+              <option value="empire">Провозглашение Германской империи (Вильгельм I — император)</option>
+              <option value="fr_const">Принятие французской конституции 1875 года</option>
+              <option value="commune">Объявление Парижской коммуны</option>
+            </select>
+            <button class="btn" onclick="checkQ3()">Проверить</button>
+          </div>
+          <div id="q3fb" class="q-feedback"></div>
+        </div>
+
+        <hr style="border:none; height:1px; background:linear-gradient(90deg, transparent, rgba(212,175,55,.6), transparent); margin:12px 0;">
+
+        <div class="q-item">
+          <p><strong>4.</strong> Что ускорило экономический рывок Германии в 1870-е годы?</p>
+          <div class="q-row">
+            <select id="q4" class="form-control">
+              <option value="">— выберите —</option>
+              <option value="unify">Единый рынок, отмена таможенных границ, единая валюта и меры</option>
+              <option value="gold">Открытие крупных месторождений золота в Пруссии</option>
+              <option value="colony">Передача Францией всех колоний Германии в 1871 году</option>
+            </select>
+            <button class="btn" onclick="checkQ4()">Проверить</button>
+          </div>
+          <div id="q4fb" class="q-feedback"></div>
+        </div>
+
+      </div>
+      <p class="muted" style="margin-top:10px;">Подсказка: см. разделы «Франция: путь к Третьей республике» и «Германия: объединение и рывок».</p>
+    </section>
+
+  </div>
+
+  <footer>
+    &copy; 2025–2026 Блочный проект GPT/Leader — «Франция и Германия: борьба за лидерство в Европе»
+  </footer>
+
+  <script>
+    // Мини-практикум — проверки
+    function checkQ1(){
+      const val = (document.getElementById('q1').value || '').trim();
+      const fb = document.getElementById('q1fb');
+      if(!val){ fb.innerHTML = '<span class="bad">Введите год.</span>'; return; }
+      const correct = '1870';
+      if(val === correct){
+        fb.innerHTML = '<span class="ok">Верно!</span> Третья республика провозглашена <strong>4 сентября 1870</strong> года.';
+      } else {
+        fb.innerHTML = '<span class="bad">Неверно.</span> Подумайте о событиях сразу после плена Наполеона III.';
+      }
+    }
+    function checkQ2(){
+      const val = (document.getElementById('q2').value || '').trim();
+      const fb = document.getElementById('q2fb');
+      if(!val){ fb.innerHTML = '<span class="bad">Введите число.</span>'; return; }
+      if(val === '72'){
+        fb.innerHTML = '<span class="ok">Верно!</span> Парижская коммуна существовала <strong>72 дня</strong> (18 марта — 28 мая 1871).';
+      } else {
+        fb.innerHTML = '<span class="bad">Неверно.</span> Вспомните весенние даты 1871 года.';
+      }
+    }
+    function checkQ3(){
+      const val = document.getElementById('q3').value;
+      const fb = document.getElementById('q3fb');
+      if(!val){ fb.innerHTML = '<span class="bad">Сделайте выбор.</span>'; return; }
+      if(val === 'empire'){
+        fb.innerHTML = '<span class="ok">Верно!</span> В Версале провозглашена <strong>Германская империя</strong>, Вильгельм I — император.';
+      } else {
+        fb.innerHTML = '<span class="bad">Неверно.</span> Это событие связано с объединением Германии.';
+      }
+    }
+    function checkQ4(){
+      const val = document.getElementById('q4').value;
+      const fb = document.getElementById('q4fb');
+      if(!val){ fb.innerHTML = '<span class="bad">Сделайте выбор.</span>'; return; }
+      if(val === 'unify'){
+        fb.innerHTML = '<span class="ok">Верно!</span> Единый рынок, валюта и отмена внутренних пошлин ускорили индустриализацию.';
+      } else {
+        fb.innerHTML = '<span class="bad">Неверно.</span> Подумайте о последствиях политического объединения и экономической унификации.';
+      }
+    }
+
+    // Плавное появление секций при скролле
+    const sections = Array.from(document.querySelectorAll('section'));
+    sections.forEach(s => s.classList.add('reveal'));
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if(e.isIntersecting){ e.target.classList.add('inview'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -5% 0px' });
+    sections.forEach(s => io.observe(s));
+  </script>
+</body>
+</html>
+
+
